@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d4acf5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    border: 2px solid #51057c;
+    padding: 12px;
+    width: 320px;
+    box-shadow: 2px 2px 6px rgba(116, 8, 179, 0.2);
+    border-radius: 12px;
+}
+
+.card h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 8px;
+}
+
+
+input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+
+.actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+}
+
+.actions input,
+.actions button {
+    flex: 1;
+    padding: 8px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.actions input {
+    background-color: #91bcfd;
+    color: rgb(26, 92, 122);
+}
+
+.actions button {
+    background-color: #91bcfd;
+    color: rgb(26, 92, 122);
+}
